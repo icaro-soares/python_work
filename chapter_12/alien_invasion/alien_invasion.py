@@ -26,6 +26,7 @@ class AlienInvasion:
         while True:
             # Loop principal do jogo
             self._check_events()
+            self.ship.update()
             self._update_screen()
             self.clock.tick(60) # Controla a taxa de quadros do jogo
 
@@ -35,6 +36,17 @@ class AlienInvasion:
             # Loop para controlar o que cada evento faz
             if event.type == pygame.QUIT:
                 sys.exit()
+            elif event.type == pygame.KEYDOWN: # Detecta a tecla pressionada
+                # Move a espaçonave para direita
+                if event.key == pygame.K_RIGHT:
+                    self.ship.moving_right = True
+                if event.key == pygame.K_LEFT:
+                    self.ship.moving_left = True
+            elif event.type == pygame.KEYUP:
+                if event.key == pygame.K_RIGHT:
+                    self.ship.moving_right = False
+                if event.key == pygame.K_LEFT:
+                    self.ship.moving_left = False
 
 
     def _update_screen(self):
