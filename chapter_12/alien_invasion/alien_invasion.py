@@ -25,15 +25,23 @@ class AlienInvasion:
         """Classe que vai inicializar o jogo"""
         while True:
             # Loop principal do jogo
-            for event in pygame.event.get():
-                # Loop para controlar o que cada evento faz
-                if event.type == pygame.QUIT:
-                    sys.exit()
-
-            self.screen.fill(self.settings.bg_color) # Configurações de cor do BG
-            self.ship.blitme() # Desenha a espaçonave na tela
-            pygame.display.flip() # Deixa a tela desenhada mais recentemente visível
+            self._check_events()
+            self._update_screen()
             self.clock.tick(60) # Controla a taxa de quadros do jogo
+
+
+    def _check_events(self):
+        for event in pygame.event.get():
+            # Loop para controlar o que cada evento faz
+            if event.type == pygame.QUIT:
+                sys.exit()
+
+
+    def _update_screen(self):
+        self.screen.fill(self.settings.bg_color)  # Configurações de cor do BG
+        self.ship.blitme()  # Desenha a espaçonave na tela
+
+        pygame.display.flip()  # Deixa a tela desenhada mais recentemente visível
 
 
 if __name__ == '__main__':
