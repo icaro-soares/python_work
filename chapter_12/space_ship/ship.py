@@ -12,7 +12,7 @@ class Ship:
 
         self.rect.center = self.screen_rect.center
 
-        self.x = float(self.rect.x)
+        self.x = self.rect.x
 
         self.moving_right = False
         self.moving_left = False
