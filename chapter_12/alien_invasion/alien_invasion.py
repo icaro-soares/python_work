@@ -16,11 +16,11 @@ class AlienInvasion:
         pygame.init()
         self.settings = Settings()
 
-        
+
         self.screen = pygame.display.set_mode(
             (self.settings.screen_width, self.settings.screen_height)
         )
-        
+
 
         """
         self.screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
@@ -41,7 +41,7 @@ class AlienInvasion:
             # Loop principal do jogo
             self._check_events() # Controla os eventos
             self.ship.update() # Atualiza a posição da nave na tela
-            self._update_bullets()                
+            self._update_bullets()
             self.bullets.update() # Atualiza tudo que acontece com as balas
             self._update_screen() # Atualiza a tela
 
