@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="43f3a382-0e9f-4cf5-b0c0-d7f2fc3dbe0e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/python_work.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.vscode/launch.json" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3150479558430357" />
+      <entry key="MS500" value="2.498802661963362" />
+      <entry key="S2" value="4.4982326617856465" />
+      <entry key="S5" value="6.15896633351684" />
+      <entry key="S10" value="7.909398857255958" />
+      <entry key="S30" value="18.270495590844217" />
+      <entry key="S60" value="32.68100316516233" />
+      <entry key="M2" value="48.008332265715005" />
+      <entry key="M5" value="62.30121133106004" />
+      <entry key="M10" value="68.27840828975988" />
+      <entry key="M15" value="70.43153921385638" />
+      <entry key="M30" value="72.67083207882767" />
+      <entry key="H1" value="73.82394314421876" />
+      <entry key="H2" value="74.40907295619968" />
+      <entry key="H4" value="74.70380798836874" />
+      <entry key="D1" value="74.95053315831044" />
+      <entry key="W1" value="74.99293081817922" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.8599443444905686E-205" />
+      <entry key="MS500" value="1.1321396218048137E-41" />
+      <entry key="S2" value="5.8006287931555106E-11" />
+      <entry key="S5" value="8.058471578771453E-5" />
+      <entry key="S10" value="0.009367880151469516" />
+      <entry key="S30" value="0.2814354968780516" />
+      <entry key="S60" value="0.7272381910239165" />
+      <entry key="M2" value="1.196125040543453" />
+      <entry key="M5" value="1.6250143385451472" />
+      <entry key="M10" value="1.8021786400043587" />
+      <entry key="M15" value="1.8657043124119639" />
+      <entry key="M30" value="1.9316133524639134" />
+      <entry key="H1" value="1.965490935720368" />
+      <entry key="H2" value="1.9826657643961456" />
+      <entry key="H4" value="1.991312859440164" />
+      <entry key="D1" value="1.9985493540377555" />
+      <entry key="W1" value="1.9997926964475163" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2595757969110217" />
+      <entry key="MS500" value="2.4744117365326104" />
+      <entry key="S2" value="4.487244802220642" />
+      <entry key="S5" value="6.152867793370652" />
+      <entry key="S10" value="7.912416350082529" />
+      <entry key="S30" value="18.523149231374955" />
+      <entry key="S60" value="33.37103395050124" />
+      <entry key="M2" value="49.17354373811645" />
+      <entry key="M5" value="63.90928719403075" />
+      <entry key="M10" value="70.07116576732804" />
+      <entry key="M15" value="72.290734580145" />
+      <entry key="M30" value="74.59907242904082" />
+      <entry key="H1" value="75.78771708500355" />
+      <entry key="H2" value="76.39087248943478" />
+      <entry key="H4" value="76.69468578486234" />
+      <entry key="D1" value="76.94900973019854" />
+      <entry key="W1" value="76.99271311050832" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Nbyei5Fg9TL7IM55LUkrj3Xie2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.alien_invasion.executor": "Run",
+    "Python.hello_world.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="alien_invasion" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\Downloads\python_work\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/chapter_12/alien_invasion" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/chapter_12/alien_invasion/alien_invasion.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="hello_world" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\Downloads\python_work\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/hello_world.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="43f3a382-0e9f-4cf5-b0c0-d7f2fc3dbe0e" name="Changes" comment="" />
+      <created>1797530173656</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797530173656</updated>
+      <workItem from="1797530190429" duration="12000" />
+      <workItem from="1797530228381" duration="844000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/python_work$alien_invasion.coverage" NAME="alien_invasion Coverage Results" MODIFIED="1797531024358" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter_12/alien_invasion" />
+    <SUITE FILE_PATH="coverage/python_work$hello_world.coverage" NAME="hello_world Coverage Results" MODIFIED="1797530976606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
