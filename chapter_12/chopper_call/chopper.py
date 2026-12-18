@@ -7,7 +7,7 @@ class Chopper:
         self.settings = cc_game.settings
         self.screen_rect = self.screen.get_rect()     
 
-        self.image = pygame.image.load('chapter_12/chopper_call/images/chopper-pq.bmp')
+        self.image = pygame.image.load('images/chopper-pq.bmp')
         self.rect = self.image.get_rect()
 
         self.rect.midleft = self.screen_rect.midleft

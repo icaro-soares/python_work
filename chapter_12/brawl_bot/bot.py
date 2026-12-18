@@ -8,7 +8,7 @@ class Bot:
         self.screen = bb_game.screen
         self.screen_rect = bb_game.screen.get_rect()
 
-        self.image = pygame.image.load('chapter_12/brawl_bot/images/brawlbot_trans.bmp')
+        self.image = pygame.image.load('images/brawlbot_trans.bmp')
         self.rect = self.image.get_rect()
 
         self.rect.center = self.screen_rect.center

@@ -9,7 +9,7 @@ class Ship:
         self.settings = ss_game.settings
 
         self.image = pygame.image.load(
-            'chapter_12/space_ship/images/purple_spaceship.bmp'
+            'images/purple_spaceship.bmp'
             )
         self.rect = self.image.get_rect()
 
