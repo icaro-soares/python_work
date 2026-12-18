@@ -1,12 +1,11 @@
 import sys
-
 import pygame
 
+
 from settings import Settings
-
 from ship import Ship
-
 from bullet import Bullet
+from alien import Alien
 
 
 class AlienInvasion:
@@ -32,6 +31,9 @@ class AlienInvasion:
 
         self.ship = Ship(self)
         self.bullets = pygame.sprite.Group()
+        self.aliens = pygame.sprite.Group()
+
+        self._create_fleet()
         self.clock = pygame.time.Clock()
 
 
@@ -96,12 +98,18 @@ class AlienInvasion:
                 self.bullets.remove(bullet)
 
 
+    def _create_fleet(self):
+        alien = Alien(self)
+        self.aliens.add(alien)
+
+
     def _update_screen(self):
         self.screen.fill(self.settings.bg_color)  # Configurações de cor do BG
         for bullet in self.bullets.sprites():
             bullet.draw_bullet()
 
-        self.ship.blitme()  # Desenha a espaçonave na tela
+        self.ship.blitme()
+        self.aliens.draw(self.screen)# Desenha a espaçonave na tela
 
         pygame.display.flip()  # Deixa a tela desenhada mais recentemente visível
 
